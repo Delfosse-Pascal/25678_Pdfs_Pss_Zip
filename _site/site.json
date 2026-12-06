@@ -1,0 +1,23 @@
+{
+ "id": "25678_Pdfs_Pss_Zip",
+ "titre": "Partitions — salle de concert",
+ "date": "2026-11-25",
+ "medias": 445,
+ "types": [
+  "partitions",
+  "pdf",
+  "midi",
+  "lilypond",
+  "zip",
+  "audio"
+ ],
+ "apercu": "_site/apercu.jpg",
+ "curseur": {
+  "forme": "tête de note ronde inclinée −20° (24 × 17 px) au contour or, avec hampe, vibrato léger, inclinaison selon la vitesse",
+  "centre": "point d'encre 4 px #1f1813 cerclé d'un liseré crème #fff7e6",
+  "couleur": "or de loge #c9a23a + encre #1f1813 ; survol or clair #ffd88a",
+  "trainee": "ruban de portée à 5 lignes qui suit le tracé et s'efface + notes ♪ qui montent en ondulant",
+  "survol": "clé de sol dorée + libellé contextuel (Ouvrir, Écouter, Voir, Lire, Télécharger) ; viseur à barres de mesure sur les images ; caret sur les champs",
+  "clic": "accord : 3 ondes concentriques or + gerbe de 8 à 14 notes"
+ }
+}
